@@ -1,0 +1,6 @@
+{
+  "name": "Hope Medical Center",
+  "description": "An elegant, comprehensive, and highly interactive digital portal for Hope Medical Center featuring medical departments, directory, specialist filter, live appointment scheduler, and patient feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
